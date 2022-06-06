@@ -7,6 +7,11 @@ This part of the system is in charge of three key components of the project. The
 
 Additionally, a light database (DB) is also used in order for all the components to be able to access the data in parallel.
 
+<p align=center>
+<img src="https://user-images.githubusercontent.com/55751459/172218840-844fcc48-6ffc-4396-b405-5eb82f153763.png" width=35% height=35%>
+</p>
+
+
 ## Persistence management
 As explained previously, the data produced by the system is stored in a database. The database chosen is an SQLite3. This type of database does not need a service running. Instead, it uses a single file that can be accessed at the same time by different programs. The read/write policy allows for concurrent reads and blocking writes. SQLite3 also has a [“Write Ahead Logging” (WAL)](https://www.sqlite.org/wal.html) in order to get concurrent reads and writes. However this has not been considered necessary and therefore not used. The access policy in use allows to consider the DB as the single source of truth (SSOT) for all the data in the system.
 
