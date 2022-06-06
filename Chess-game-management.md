@@ -21,7 +21,7 @@ Moreover, the device connected to the other end of the UART channel is the Ardui
 The UART port is handled from the raspberry side in order to construct moves. The procedure to build moves with the data received from the UART can be represented with the following flow diagram.
 
 <p align="center">
-<img src="https://github.com/xXIty/fcup_sistemas_embutidos/blob/main/images/rpi_uart_flow_diagram.png?raw=true" width=35% height=35%>
+<img src="https://github.com/xXIty/fcup_sistemas_embutidos/blob/main/images/rpi_uart_flow_diagram.png?raw=true" width=40% height=40%>
 </p>
 
 It is worth noticing that after this process has finished, the program checks weather the move is valid and sends through the UART the corresponding LED configuration (green for valid move and red for an invalid move).
