@@ -1,7 +1,7 @@
 # Raspberry Pi 3 insights
 
 This part of the system is in charge of three key components of the project. These components are:
-- Progressive Web App for phone devices. More info in [[PWA]].
+- Progressive Web App for phone devices. More info in [[Web App]].
 - Chess game maintenance. More info in [[Chess game management]].
 - Chess engine for game evaluation. More info in [[Chess game management]].
 
