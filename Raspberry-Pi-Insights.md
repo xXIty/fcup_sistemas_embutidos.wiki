@@ -8,7 +8,7 @@ This part of the system is in charge of three key components of the project. The
 Additionally, a light database (DB) is also used in order for all the components to be able to access the data in parallel.
 
 <p align=center>
-<img src="https://user-images.githubusercontent.com/55751459/172218840-844fcc48-6ffc-4396-b405-5eb82f153763.png" width=35% height=35%>
+<img src="https://github.com/xXIty/fcup_sistemas_embutidos/blob/main/images/rpi_insights.png?raw=true" width=35% height=35%>
 </p>
 
 
