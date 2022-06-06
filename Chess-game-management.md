@@ -12,7 +12,11 @@ Because the evaluation of a chess match can be a computational intensive process
 
 The two scripts can be found in the path `rpi/engine/`.
 
+## Basic program flow
+The main program state machine can be seen in the figure below.  It starts waiting for a signal from the web application when the user wants to start a match.
+
 ## Connection with the Arduino
+
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/55751459/172214378-15c02c00-1bc3-4922-9a1f-77dd06ce7758.png" width=35% height=35%>
