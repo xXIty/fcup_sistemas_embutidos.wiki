@@ -20,7 +20,7 @@ All the management of the buttons and leds is related to [[Arduino]]. We used br
 
 After inputing our moves using the buttons that information will be sent to [[Raspberry Pi Insights]], and it is in there that the engine of all the operations will be running. So, it is Raspberry Pi that will deal with stuff like checking if a move is valid, evaluating the chess position, get best moves in a certain position, etc.
 
-Now for the [[Android]], we are using it as a mean to display our PWA (Progressive Web App). Through the phone we are able to connect to raspberry and do things like: starting a game, choosing the color you want to play, choose the piece you want when promoting a pawn, save games, specific board positions and evaluate them.
+Now for the [[Android (PWA)]], we are using it as a mean to display our PWA (Progressive Web App). Through the phone we are able to connect to raspberry and do things like: starting a game, choosing the color you want to play, choose the piece you want when promoting a pawn, save games, specific board positions and evaluate them.
 
 ## Development state
 
