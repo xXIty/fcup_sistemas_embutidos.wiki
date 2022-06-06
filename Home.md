@@ -35,8 +35,15 @@ This was our idealized schedule at the beginning:
 We had a delay with the arrival of the material so the hardware implementation got a little bit delayed but we managed to keep developing everything software related by testing with hardware simulators. 
 So by knowing that we wouldn't be able to fully build the hardware part we still built everything to work as it was complete. For testing, since we physically only have two rows of buttons, we can change the wires placement to one that it accesses the row/column we need. Also another method we used for testing is by saving specific board positions that allow us to show everything is actually working. For example, we can put a pawn in the second row ready to promote and with this we can test the promotion pop up in the Android using the buttons we have.   
 
+## Documentation for the different modules/components:
 
-  
+The documentation for the different modules of this project can be found in this adjacent wiki pages:
+
+- [[Arduino]] 
+- [[Raspberry Pi|Raspberry Pi Insights]]
+    - [[Android (PWA)]]
+    - [[Chess game management]]
+
 
 
   
