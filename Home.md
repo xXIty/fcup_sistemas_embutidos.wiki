@@ -37,7 +37,7 @@ The documentation for the different modules of this project can be found in this
 
 - [[Arduino]] 
 - [[Raspberry Pi|Raspberry Pi Insights]]
-    - [[Android (PWA)]]
+    - [[Android (Web App) |Web App]]
     - [[Chess game management]]
 
 ## Project contributors 
