@@ -1,11 +1,10 @@
 This part of the software stack runs on the Raspberry Pi.  It is the main point of coordination between the hardware interface and the web application, and is also the software that checks the validity of the game state, as it makes use of a library to know chess rules.
 
 The tasks of this set of scripts are:
-1. Listening for input from the Arduino regarding button press
-2. Sending signals to Arduino regarding validity of moves
-3. Managing the state of the match, with validity check for chess rules and match end causes.
-4. Listening for changes on the game being played from the web application
-5. Evaluating the different match states with the Stockfish engine
+1. Use the UART port to communicate with the chess board hardware.
+1. Managing the state of the match, with validity check for chess rules and match end causes.
+1. Listening for changes on the game being played from the web application
+1. Evaluating the different match states with the Stockfish engine
 
 Because the evaluation of a chess match can be a computational intensive process, and we need all other tasks to run constantly, we divided these tasks in two scripts, 1-4 in one and the evaluation (5) in another. This way the evaluation part can run standalone as a different process without blocking the game management.
 
