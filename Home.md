@@ -25,7 +25,7 @@ This was our idealized schedule at the beginning:
 
 ![gaant](https://user-images.githubusercontent.com/59899809/172205578-71111fe3-be34-4624-b542-6fbef1c94c69.PNG)
 
-[[/img/gaant.PNG|Gaant Diagram]]
+[[main/img/gaant.PNG|Gaant Diagram]]
 
 
 We had a delay with the arrival of the material so the hardware implementation got a little bit delayed but we managed to keep developing everything software related by testing with hardware simulators. 
