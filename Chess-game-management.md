@@ -1,16 +1,32 @@
 This part of the software stack runs on the Raspberry Pi.  It is the main point of coordination between the hardware interface and the web application, and is also the software that checks the validity of the game state, as it makes use of a library to know chess rules.
 
-The tasks of this set of scripts are:
-1. Use the UART port to communicate with the chess board hardware.
-1. Managing the state of the match, with validity check for chess rules and match end causes.
-1. Listening for changes on the game being played from the web application
-1. Evaluating the different match states with the Stockfish engine
+The tasks are devided into two concurrent programs:
+1. Program in charge of maintaining the game play.
+    1. Use the UART port to communicate with the chess board hardware.
+    1. Use a named pipe to communicate the state of the game.
+    1. Update the database with the development of the game.
+1. A program that queries the database and evaluates chess game positions.
 
-Because the evaluation of a chess match can be a computational intensive process, and we need all other tasks to run constantly, we divided these tasks in two scripts, 1-4 in one and the evaluation (5) in another. This way the evaluation part can run standalone as a different process without blocking the game management.
+The reason to perform the evaluation in a separate process is that it can be a computationally intensive process, and we need all other tasks to run at all time. This way the evaluation part can run standalone as a different process without blocking the game management.
 
 The two scripts can be found in the path `rpi/engine/`.
 
-## Management of the UART port
+## Game play program
+As explained, this program maintains the game play state.
+
+### Use of the Named Pipe
+The named pipe is always used for reading. There are two use cases that use the pipe. These are:
+- If no game is being played the programs blocks until the web application indicates through the pipe that a game is being played
+- If the program indicated that a game is in the middle of a pawn promotion it uses the pipe to receive the users piece choice.
+
+The encodings of the pieces are the following letters:
+- n: Night
+- q: Queen
+- b: Bishop
+- r: Roc
+
+
+### Management of the UART port
 The UART port of the Raspberry is used to:
 - Receive information about the buttons pressed in the board and 
 - Send LEDs configurations for the board.
@@ -25,7 +41,7 @@ The UART port is handled from the raspberry side in order to construct moves. Th
 
 It is worth noticing that after this process has finished, the program checks weather the move is valid and sends through the UART the corresponding LED configuration (green for valid move and red for an invalid move).
 
-## Evaluation
+## Evaluation program
 This is the part that runs on a standalone script, called `eval.py`.  It makes use of the same `chess` library combined with the Stockfish engine.  We explain below how it is compiled to run on the Raspberry Pi.
 
 ### Stockfish
