@@ -5,7 +5,7 @@ Project developed by:
 
 ## Description of the project 
 
-This was a project done for the curricular unit of Embedded systems in Faculdade de Ciências da Universidade do Porto. In this project our objective is to create a whole around working smart chess board. For this we combined three different systems, them being: [[Arduino]], [[Raspberry Pi Insights]] and [[Android]].
+This was a project done for the curricular unit of Embedded systems in Faculdade de Ciências da Universidade do Porto. In this project our objective is to create a whole around working smart chess board. For this we combined three different systems, them being: [[Arduino]], [[Raspberry Pi Insights]|Raspberry Pi] and [[Android]].
 
 Our idea was to implement a combination of buttons and leds into a normal chess board. For each square of the board we would have a button and a led, and the game would be played by inputing moves using the buttons. 
 
