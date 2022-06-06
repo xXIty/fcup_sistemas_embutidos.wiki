@@ -23,7 +23,7 @@ Now for the [[Android]], we are using it as a mean to display our PWA (Progressi
 At this point we managed to implement everything we had in vision, other from the limitations we had with hardware. This problems are described in the [report](Final_Report.pdf).
 This was our idealized schedule at the beginning: 
 
-![Gaant Diagram ](img/gaant.PNG) 
+![Gaant Diagram ](../img/gaant.PNG) 
 
 
 We had a delay with the arrival of the material so the hardware implementation got a little bit delayed but we managed to keep developing everything software related by testing with hardware simulators. 
