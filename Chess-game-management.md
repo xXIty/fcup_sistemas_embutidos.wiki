@@ -1,4 +1,3 @@
-# Chess game management
 This part of the software stack runs on the Raspberry Pi.  It is the main point of coordination between the hardware interface and the web application, and is also the software that checks the validity of the game state, as it makes use of a library to know chess rules.
 
 The tasks of this set of scripts are:
@@ -12,15 +11,20 @@ Because the evaluation of a chess match can be a computational intensive process
 
 The two scripts can be found in the path `rpi/engine/`.
 
-## Basic program flow
-The main program state machine can be seen in the figure below.  It starts waiting for a signal from the web application when the user wants to start a match.
+## Management of the UART port
+The UART port of the Raspberry is used to:
+- Receive information about the buttons pressed in the board and 
+- Send LEDs configurations for the board.
 
-## Connection with the Arduino
+Moreover, the device connected to the other end of the UART channel is the Arduino which is in charge of all the chess board hardware. For more information about LED configurations and data mappings visit the [[Arduino]] page.
 
+The UART port is handled from the raspberry side in order to construct moves. The procedure to build moves with the data received from the UART can be represented with the following flow diagram.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/55751459/172214378-15c02c00-1bc3-4922-9a1f-77dd06ce7758.png" width=35% height=35%>
+<img src="https://github.com/xXIty/fcup_sistemas_embutidos/blob/main/images/rpi_uart_flow_diagram.png?raw=true" width=35% height=35%>
 </p>
+
+It is worth noticing that after this process has finished, the program checks weather the move is valid and sends through the UART the corresponding LED configuration (green for valid move and red for an invalid move).
 
 ## Evaluation
 This is the part that runs on a standalone script, called `eval.py`.  It makes use of the same `chess` library combined with the Stockfish engine.  We explain below how it is compiled to run on the Raspberry Pi.
