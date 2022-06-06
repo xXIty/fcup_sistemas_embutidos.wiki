@@ -15,7 +15,7 @@ The two scripts can be found in the path `rpi/engine/`.
 ## Connection with the Arduino
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/55751459/172214378-15c02c00-1bc3-4922-9a1f-77dd06ce7758.png" width=30% height=30%>
+<img src="https://user-images.githubusercontent.com/55751459/172214378-15c02c00-1bc3-4922-9a1f-77dd06ce7758.png" width=35% height=35%>
 </p>
 
 ## Evaluation
