@@ -21,7 +21,7 @@ Now for the [[Android (Web App) |Web App]], we are using it as a mean to display
 
 ## Development state
 
-At this point we managed to implement everything we had in vision, other from the limitations we had with hardware. This problems are described in the [report](Final_Report.pdf).
+At this point we managed to implement everything we had in vision, other from the limitations we had with hardware. This problems are described in the [report](report.pdf).
 This was our idealized schedule at the beginning: 
 
 <p align="center">
