@@ -5,16 +5,33 @@ This system is responsible for:
 - Forward the input from the buttons to the [[Raspberry Pi| Raspberry Pi Insights]]
 - Control the leds  
 
-## Button mapping
+## Arduino + Physical interface assembly
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/59899809/172219747-4f0f365a-73cf-404c-b21a-3bda640dd152.jpg" width=35% height=35% alt="Buttons photo"/>
+  <img src="https://user-images.githubusercontent.com/59899809/172219747-4f0f365a-73cf-404c-b21a-3bda640dd152.jpg" width=15% height=15% alt="Buttons photo"/>
 </p> 
 
-This image is a representation of how we built 
+This is a picture of what we have built in terms of hardware.
+As we can see we have:
+- Two bread boards with the buttons displayed
+- One bread board for the two leds 
+
+The cables are divided by colors. The ones that are connected to the Arduino work as it follows: the yellow wires are related to the leds, white wires are relative to the columns and the two green wires are one for each row.
+Right now we are working with two rows and eight columns but this interpretation is made by the Arduino. It is this flexibility on the interpretation that allows us to move the wires into any pin to get the desired configuration.     
+
+### Matrix approach 
+
+Since we intended to have 64 buttons and 64 leds connected to the Arduino we had to find a solution to not having to use 128 pins. The method we chose was building a matrix with the button display. The following image shows a representation of this.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59899809/172216053-bb7fe3b4-f7e9-4c92-bf9f-7a134ec31b4a.jpg" width=50% height=50% alt="Button Matrix Diagram"/>
+</p>
+
+As we can see, 
+
+### Button mapping
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59899809/172215852-f9256d49-72f8-44fd-8095-dfdf073a2c1f.jpg" alt="Button mapping"/>
 </p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/59899809/172216053-bb7fe3b4-f7e9-4c92-bf9f-7a134ec31b4a.jpg" width=50% height=50% alt="Button Matrix Diagram"/>
-</p>
+
+This image represents how the Arduino understands the playing board. This is done by simple algebra, where there is a mul 
