@@ -20,10 +20,10 @@ The named pipe is always used for reading. There are two use cases that use the 
 - If the program indicated that a game is in the middle of a pawn promotion it uses the pipe to receive the users piece choice.
 
 The encodings of the pieces are the following letters:
-- n: Night
+- n: Knight
 - q: Queen
 - b: Bishop
-- r: Roc
+- r: Rook
 
 
 ### Management of the UART port
@@ -50,7 +50,7 @@ To get the stockfish engine running on the raspberry we compiled it from source.
 wget https://github.com/official-stockfish/Stockfish/archive/refs/tags/sf_15.zip
 cd src
 make help
-make -j build ARCH=armv8
+make -j build ARCH=armv7-neon
 ```
 
 
