@@ -1,5 +1,5 @@
 # Raspberry Pi 3 insights
-
+[[Home]]
 This part of the system is in charge of three key components of the project. These components are:
 - Progressive Web App for phone devices.
 - Chess game maintenance.
