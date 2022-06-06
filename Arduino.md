@@ -5,9 +5,9 @@ This system is responsible for:
 - Forward the input from the buttons to the [[Raspberry Pi| Raspberry Pi Insights]]
 - Control the leds  
 
-##Button mapping
+## Button mapping
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/59899809/172219747-4f0f365a-73cf-404c-b21a-3bda640dd152.jpg" alt="Buttons photo"/>
+  <img src="https://user-images.githubusercontent.com/59899809/172219747-4f0f365a-73cf-404c-b21a-3bda640dd152.jpg" width=35% height=35% alt="Buttons photo"/>
 </p> 
 
 <p align="center">
