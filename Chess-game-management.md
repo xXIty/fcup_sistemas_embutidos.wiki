@@ -14,9 +14,9 @@ The two scripts can be found in the path `rpi/engine/`.
 
 ## Connection with the Arduino
 
-
-![image](https://user-images.githubusercontent.com/55751459/172214378-15c02c00-1bc3-4922-9a1f-77dd06ce7758.png)
-
+<p align="center">
+<img src="https://user-images.githubusercontent.com/55751459/172214378-15c02c00-1bc3-4922-9a1f-77dd06ce7758.png" width=30% height=30%>
+</p>
 
 ## Evaluation
 This is the part that runs on a standalone script, called `eval.py`.  It makes use of the same `chess` library combined with the Stockfish engine.  We explain below how it is compiled to run on the Raspberry Pi.
