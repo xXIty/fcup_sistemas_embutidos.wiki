@@ -15,7 +15,7 @@ After stating the move we are trying to do, the leds on those squares will light
 
 All the management of the buttons and leds is related to [[Arduino]]. We used bread boards to do the connections of all the buttons and leds. So that we wouldn't have to use 64 pins of the Arduino just for the buttons we went with a matrix approach. Instead of every button having a individual connection to the Arduino we made it so there would be a pin for each column and a pin for each row. With this, we are able to turn 64 pins into just 16 (8 rows + 8 columns). 
 
-After inputing our moves using the buttons that information will be sent to [[Raspberry Pi Insights]], and it is in there that the engine of all the operations will be running. So, it is Raspberry Pi that will deal with stuff like checking if a move is valid, evaluating the chess position, get best moves in a certain position, etc.
+After inputing our moves using the buttons that information will be sent to [[Raspberry Pi|Raspberry Pi Insights]], and it is in there that the engine of all the operations will be running. So, it is Raspberry Pi that will deal with stuff like checking if a move is valid, evaluating the chess position, get best moves in a certain position, etc.
 
 Now for the [[Android (Web App) |Web App]], we are using it as a mean to display our WA (Web App). Through the phone we are able to connect to raspberry and do things like: starting a game, choosing the color you want to play, choose the piece you want when promoting a pawn, save games, specific board positions and evaluate them.
 
