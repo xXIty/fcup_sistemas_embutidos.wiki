@@ -2,11 +2,14 @@ Embedded systems project - Intelligent Chessboard
 Project developed by: 
 [Miquel Julia](https://github.com/xXIty), [Diogo Costa Vale](https://github.com/Diogo-Vale), [Marc Clascà Ramírez](https://github.com/clasqui), [Jordi Aguilar](https://github.com/dhap0) and [José Gabriel Cruz Almeida]()
   
-[Raspberry Pi](//link to raspberry read me )
+[[Raspberry Pi Insights]]
 
 This was a project done for the curricular unit of Embedded systems in Faculdade de Ciências da Universidade do Porto. In this project our objective is to create a whole around working smart chess board. For this we combined three different systems, them being: Arduino, Raspberry Pi and Android.
 
 Our idea was to implement a combination of buttons and leds into a normal chess board. For each square of the board we would have a button and a led, and the game would be played by inputing moves using the buttons. This works by every move being composed of two button pushes, where the first button pressed relates to the piece we want to move and the second press should be of the button related to the square where we want to move our piece.   
-After stating the move we are trying to do, the leds on those squares will light green if the move is considered valid and red if the opposite. It is to note that this project doesn't relate to a chess board that moves the pieces for itself, so after confirmation of validity the user must do the move manually. Another feature about the leds would be that when the piece to be moved is chosen (first press of the button) the leds would light up on the squares of all possible moves that piece has or even the best move possible.  
+After stating the move we are trying to do, the leds on those squares will light green if the move is considered valid and red if the opposite. It is to note that this project doesn't relate to a chess board that moves the pieces for itself, so after confirmation of validity the user must do the move manually. Another feature about the leds would be that when the piece to be moved is chosen (first press of the button) the leds would light up on the squares of all possible moves that piece has or even the best move possible (according to the chess engine).
+
+All the management of the buttons and leds is related to Arduino. We built the  
+  
   
 
