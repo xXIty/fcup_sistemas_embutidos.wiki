@@ -41,4 +41,6 @@ This image represents how the Arduino understands the playing board. The output 
 We are using a system of ACKs (acknowledgment) for the input we receive from Raspberry Pi. After successfully sending a move to the engine we always wait for an ACK. This ACKs can arrive to us in the form of a 0, 1 or 2. 
 If we get a 0 it means that the move was successful and we should light up the green led to represent it; if we get a 1 it means that the move we tried to do was illegal and therefore we should light up the red led; and finally 2 is used to keep both leds turned off, this is used when we have only pressed the first button and we haven't made a full move yet so it wouldn't make sense to light any of the leds.
 
-   
+![arduino_diagram](https://user-images.githubusercontent.com/59899809/172248878-11e6ee34-8a2d-4f50-863e-62414dbfbff0.PNG)
+
+This is a representation of the state machine regarding the Arduino.   
