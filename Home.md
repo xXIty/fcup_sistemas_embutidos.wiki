@@ -22,6 +22,7 @@ Now for the [[Android]], we are using it as a mean to display our PWA (Progressi
 
 At this point we managed to implement everything we had in vision, other from the limitations we had with hardware. This problems are described in the [report](Final_Report.pdf).
 This was our idealized schedule at the beginning: 
+![gaant](https://user-images.githubusercontent.com/59899809/172205578-71111fe3-be34-4624-b542-6fbef1c94c69.PNG)
 
 ![Gaant Diagram ](../img/gaant.PNG) 
 
